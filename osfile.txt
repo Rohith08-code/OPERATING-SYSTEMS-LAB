@@ -1,0 +1,1 @@
+An Operating System (OS) is system software that acts as an interface between the user and computer hardware. It manages hardware and software resources, controls program execution, and provides essential services for the efficient functioning of a computer system.
